@@ -1,5 +1,7 @@
 # Shopping List 
 
 ## To Buy 
-- New sunscreen 
 - Cleanser refill
+- Vitamin C serume backup
+- New sunscreen 
+- Sheet masks
