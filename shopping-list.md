@@ -2,4 +2,6 @@
 
 ## To Buy 
 - New sunscreen 
-- Cleanser refill
+- Face oil 
+- Heavy night cream
+- Vaseline with SPF
